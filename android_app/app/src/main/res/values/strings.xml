@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Sakhi Sevak</string>
+    <string name="offline_title">No Internet Connection</string>
+    <string name="offline_desc">Unable to reach aajivika.sakhicredit.com. Please check your network connection and try again.</string>
+    <string name="retry_btn">Retry Connection</string>
+    <string name="exit_title">Exit Sakhi Sevak?</string>
+    <string name="exit_message">Are you sure you want to close the app?</string>
+    <string name="cancel">Cancel</string>
+    <string name="exit">Exit</string>
+</resources>

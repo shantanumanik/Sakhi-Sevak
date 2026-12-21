@@ -1,0 +1,18 @@
+{
+  "name": "Sakhi Sevak - Trusted Home Services",
+  "short_name": "Sakhi Sevak",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0D5CA8",
+  "theme_color": "#0D5CA8",
+  "description": "On-demand trusted home services marketplace across Gujarat. Background-checked electricians, plumbers, AC technicians & cleaning specialists.",
+  "icons": [
+    {
+      "src": "/images/app_icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

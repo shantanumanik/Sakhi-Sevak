@@ -1,0 +1,3 @@
+# Deny all direct public web access to sensitive KYC identity documents
+Order Deny,Allow
+Deny from all
